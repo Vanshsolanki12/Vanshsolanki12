@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Vansh Solanki 👋
 
-<!--
-**Vanshsolanki12/Vanshsolanki12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech CSE (Data Science) student at BPIT
 
-Here are some ideas to get you started:
+🌱 Currently learning Python, Data structures, and Data science
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Interests
+- Problem solving
+- Data analysis and machine learning
+- Building projects and learning new tools
+
+## Find me
+- LinkedIn: www.linkedin.com/in/vansh-solanki-8744b8426
